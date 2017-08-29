@@ -1,5 +1,4 @@
-`
-select a.order_id, a.product_id, b.name
+`select a.order_id, a.product_id, b.name
 from sale_order_line a
   
 inner join sale_order b on (a.order_id = b.id)
