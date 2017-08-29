@@ -1,13 +1,11 @@
-`select a.order_id, a.product_id, b.name
-from sale_order_line a
-  
-inner join sale_order b on (a.order_id = b.id)
-  
+`
+select a.order_id, a.product_id, b.name
+from sale_order_line a 
+inner join sale_order b on (a.order_id = b.id)  
 group by a.order_id, a.product_id, b.name
 having count(a.order_id) > 1
-order by a.order_id --b.name`
+order by a.order_id`
 
-and 
 `
 select order_id, product_id
 from sale_order_line
