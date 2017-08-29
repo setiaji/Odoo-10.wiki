@@ -1,0 +1,1 @@
+`alter table sale_order_line add unique (order_id, product_id)`
